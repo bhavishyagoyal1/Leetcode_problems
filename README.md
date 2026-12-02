@@ -22,14 +22,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0337-house-robber-iii) |
+| [0785-is-graph-bipartite](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0785-is-graph-bipartite) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -169,4 +172,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2523-closest-prime-numbers-in-range](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2523-closest-prime-numbers-in-range) |
+## Graph Theory
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
