@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0045-jump-game-ii) |
 | [0056-merge-intervals](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0056-merge-intervals) |
 | [0174-dungeon-game](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0198-house-robber) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0045-jump-game-ii) |
 | [0174-dungeon-game](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0198-house-robber) |
 | [0312-burst-balloons](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0312-burst-balloons) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0045-jump-game-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Design
 |  |
