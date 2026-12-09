@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0045-jump-game-ii) |
 | [0174-dungeon-game](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0198-house-robber) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0032-longest-valid-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/1143-longest-common-subsequence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -194,4 +196,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
