@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [2523-closest-prime-numbers-in-range](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2523-closest-prime-numbers-in-range) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Dynamic Programming
 |  |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0056-merge-intervals) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0045-jump-game-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
 | ------- |
