@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0887-super-egg-drop](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0887-super-egg-drop) |
 | [1352-product-of-the-last-k-numbers](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -208,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0032-longest-valid-parentheses) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
