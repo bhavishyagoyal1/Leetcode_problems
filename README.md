@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0278-first-bad-version) |
 | [0887-super-egg-drop](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0887-super-egg-drop) |
 | [1539-kth-missing-positive-number](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/1539-kth-missing-positive-number) |
 ## Math
@@ -223,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bhavishyagoyal1/Leetcode_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
